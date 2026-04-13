@@ -1,4 +1,67 @@
 # Optical-Flow-Based-Stereo-Digital-Image-Correlation-Without-Fine-Tuning
+# 3D-DIC-SEA-RAFT 🚀
+### Neural Network Integrated Stereo Digital Image Correlation
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python: 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)
+![Framework: PyTorch](https://img.shields.io/badge/Framework-PyTorch-ee4c2c.svg)
+
+Репозиторий содержит реализацию метода **3D Stereo Digital Image Correlation (DIC)**, интегрированного с архитектурой оптического потока **SEA-RAFT** (Simple, Efficient, Accurate RAFT). Проект ориентирован на высокоточное измерение полей перемещений и деформаций в задачах экспериментальной механики.
+
+---
+
+## 📝 Описание проекта
+
+Данный подход заменяет традиционные итерационные алгоритмы поиска соответствий на глубокое обучение. Система предназначена для анализа как плоских, так и сложных криволинейных поверхностей, включая аддитивные решетчатые структуры.
+
+
+
+## ✨ Основные преимущества
+
+* **🎯 Прецизионная точность:** Относительная погрешность определения модуля упругости составляет **< 1%**, а средняя ошибка перемещений — в пределах **0.5–1.0%** относительно коммерческого ПО.
+* **🛡️ Устойчивость к шуму:** Использование функции потерь *Mixture of Laplace loss* обеспечивает стабильную работу при вариациях освещения и сенсорном шуме.
+* **🔄 Поддержка больших деформаций:** Реализован эффективный **инкрементальный режим** для отслеживания значительных искажений и сдвига.
+* **⚡ Скорость:** Инференс нейронной сети значительно превосходит классические методы по времени обработки кадров.
+
+---
+
+## 📊 Описание датасета
+
+В репозитории представлены наборы данных для валидации алгоритма, включающие **9 типов испытаний** с различными сценариями нагружения.
+
+### Состав данных
+
+| Тип испытания | Кол-во | Метки образцов | Цель анализа |
+| :--- | :---: | :--- | :--- |
+| **Растяжение** | 5 | `a-e`, `g`, `h` | Оценка модуля Юнга (dog-bone specimens) |
+| **Сдвиг (Lattice)** | 4 | `m-s` | Эффективные параметры и локальные деформации |
+| **Сжатие** | 1 | `f` | Испытание на осадку (upsetting test) |
+
+> [!IMPORTANT]
+> Для каждого испытания доступны синхронизированные пары изображений, параметры калибровки и результаты сравнения с коммерческим ПО (в пикселях и миллиметрах).
+
+---
+
+## 🔗 Ссылки на данные
+
+* 📂 [**Dataset: Images & Calibration**](https://your-link-here.com) — исходные кадры и параметры камер.
+* 📈 [**Validation: Comparison Results**](https://your-link-here.com) — файлы верификации (CSV/Excel).
+
+---
+
+## 🛠️ Визуализация
+
+Для корректного отображения результатов рекомендуется использовать:
+* **Colormap:** `jet`
+* **Font:** `Tahoma`
+
+```python
+# Пример визуализации поля деформаций
+figure_scatter(x, y, c=strains, img_path='bg.jpg', name='Shear Strain Analysis')
+
+
+
+
 This repository contains an implementation of the 3D Stereo Digital Image Correlation (DIC) method integrated with the SEA-RAFT (Simple, Efficient, Accurate RAFT) optical flow architecture. The project is designed for high-precision measurement of displacement and strain fields in experimental mechanics.
 
 Project Description
