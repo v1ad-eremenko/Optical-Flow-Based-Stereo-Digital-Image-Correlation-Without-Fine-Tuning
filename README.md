@@ -37,9 +37,14 @@ Data Links:
 * [**Calibration**](https://drive.google.com/drive/folders/13fLGCHYduk7g5VbKmmEdw31Q33-vmUSS?usp=drive_link)
 * [**Results of DIC**](https://drive.google.com/drive/folders/1K5j9lI1yOZabto8HfQrlPGUQZ2x8R1nB?usp=drive_link)
 
-Link to comparison results
-<p align="center">
-  <img width="538" height="301" src="https://github.com/v1ad-eremenko/Optical-Flow-Based-Stereo-Digital-Image-Correlation-Without-Fine-Tuning/blob/main/Demo/Figure_4.png"></p>
+## Contact and support
+Eremenko Vladislav: eremk0.v1ad1slav@gmail.com.
+
+I appreciate your comments and ratings to help me further improve this code. If you have other questions, feel free to email me.
+##
 
 <p align="center">
-  <img width="538" height="301" src="https://github.com/v1ad-eremenko/Optical-Flow-Based-Stereo-Digital-Image-Correlation-Without-Fine-Tuning/blob/main/Demo/Figure_7.png"></p>
+  <img src="https://github.com/v1ad-eremenko/Optical-Flow-Based-Stereo-Digital-Image-Correlation-Without-Fine-Tuning/blob/main/Demo/Figure_4_2.png"></p>
+
+<p align="center">
+  <img src="https://github.com/v1ad-eremenko/Optical-Flow-Based-Stereo-Digital-Image-Correlation-Without-Fine-Tuning/blob/main/Demo/Figure_7_2.png"></p>
